@@ -1,0 +1,6 @@
+{
+  "name": "CONTOUR — Himalayan Elevation Atlas",
+  "description": "Near-black topographic elevation atlas of the Himalayan range with a live 200,000-point fractal terrain, shader iso-lines, and sub-ranges ordered highest to lowest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
